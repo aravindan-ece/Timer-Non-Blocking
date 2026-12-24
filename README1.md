@@ -42,5 +42,7 @@ Conclusion
 Successfully implemented a non-blocking Arduino program using millis() with two independent tasks running at different intervals.
 
 Simulation
-
 The project was tested successfully in Tinkercad.
+
+## Tinkercad Circuit Screenshot
+![Arduino Circuit](circuit.png)
